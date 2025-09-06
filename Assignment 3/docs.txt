@@ -1,0 +1,4 @@
+
+Q What is Preemptive and Non-Preemptive Scheduling?
+
+Ans-> Preemptive scheduling means the CPU can be taken away from a running process if a more important (or shorter/faster) process arrives. where as Non-Preemptive Scheduling is completion of process without any interaption
